@@ -1,5 +1,7 @@
 # Code Coverage with Jacoco
 
+As a developer, I want to ensure that my code lines are executed during blackbox or integration or functional testing. It is mostly useful for a case that there is no time to prepare all the test cases in advanced. 
+
 ## Using Output file
 
 Put the following jvm parameters to Server that you want to run.
@@ -11,14 +13,14 @@ When the server starts, the empty jacoco.exec is created. Initially the file siz
 If the server is not properly shut down, the data file will not be written, remains the size zero.
 
 ## Using Output tcpserver
-
+TODO
 
 How to Generate Reports from Eclipse
 
-Install [jacoco](http://www.eclemma.org) plugin to eclipse. 
-Import executed data file.
-Open Coverage View.
-Right Click "Export Session" -> "Coverage Report"
+1. Install [jacoco](http://www.eclemma.org) plugin to eclipse. 
+2. Import executed data file.
+3. Open Coverage View.
+4. Right Click "Export Session" -> "Coverage Report"
 
 
 ![image](https://cloud.githubusercontent.com/assets/11224406/23338797/1dece464-fc4f-11e6-9c88-42b03b966616.png)
