@@ -16,3 +16,4 @@ If the server is not properly shut down, the data file will not be written, rema
 How to Generate Reports from Eclipse
 
 Install [jacoco](http://www.eclemma.org) plugin to eclipse. Import executed data file 
+
