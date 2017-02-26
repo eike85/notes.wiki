@@ -15,5 +15,12 @@ If the server is not properly shut down, the data file will not be written, rema
 
 How to Generate Reports from Eclipse
 
-Install [jacoco](http://www.eclemma.org) plugin to eclipse. Import executed data file 
+Install [jacoco](http://www.eclemma.org) plugin to eclipse. 
+Import executed data file.
+Open Coverage View.
+Right Click "Export Session" -> "Coverage Report"
+
+
+![image](https://cloud.githubusercontent.com/assets/11224406/23338797/1dece464-fc4f-11e6-9c88-42b03b966616.png)
+
 
